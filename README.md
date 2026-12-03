@@ -54,13 +54,13 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="1387" height="1600" alt="WhatsApp Image 2026-12-03 at 20 37 57" src="https://github.com/user-attachments/assets/f873ae8c-14bf-4756-beec-3866742ab4f6" />
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="1352" height="1600" alt="WhatsApp Image 2026-12-03 at 20 38 15" src="https://github.com/user-attachments/assets/aecdad33-ebf9-4545-baa0-02de7246250f" />
 
 **Figure 2:** KCL verification circuit
 
@@ -92,10 +92,10 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
+| S. No. | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | V(A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Theoritical |-1.48A |1.85A |0.56A |52.63V | 
-| Practical | | | | | | |
+| Practical | 1.58A| 1.05A| 0.53A|52.6V | 
 
 ## CALCULATIONS
 
@@ -105,7 +105,9 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-*[ Paste the KVL calculation screenshot here ]*
+<img width="1057" height="1600" alt="WhatsApp Image 2026-12-03 at 20 34 48" src="https://github.com/user-attachments/assets/4ad50cea-7f1a-4ae9-9c9e-f1f8634096cc" />
+
+<img width="1587" height="1600" alt="WhatsApp Image 2026-12-03 at 20 34 57" src="https://github.com/user-attachments/assets/c0fb27f3-98b4-4c96-b33c-ed5127b32ceb" />
 
 **Figure 5:** KVL calculation
 
@@ -115,7 +117,10 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-*[ Paste the KCL calculation screenshot here ]*
+<img width="1102" height="1280" alt="WhatsApp Image 2026-12-03 at 20 35 04" src="https://github.com/user-attachments/assets/8cf7fd8d-9c6a-4ad4-b3b0-61eb4611392c" />
+
+<img width="1305" height="799" alt="WhatsApp Image 2026-12-03 at 20 35 15" src="https://github.com/user-attachments/assets/446fa065-7d34-47b2-80e8-e5ac639ff3b1" />
+
 
 **Figure 6:** KCL calculation
 
